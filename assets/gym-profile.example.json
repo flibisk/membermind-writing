@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1.0",
+  "revision": 1,
+  "gym_id": "gym_example_uk",
+  "gym_name": "Example Strength Club (fictional)",
+  "location": {
+    "city": "Bristol",
+    "country_code": "GB",
+    "timezone": "Europe/London"
+  },
+  "language": {
+    "locale": "en-GB",
+    "confirmed": true,
+    "house_rules": ["Use -ise endings.", "Keep official class names unchanged."]
+  },
+  "sender": {
+    "perspective": "gym_team",
+    "byline": null,
+    "member_address": "you",
+    "sign_off": null
+  },
+  "audience": {
+    "default": "Current gym members",
+    "knowledge_notes": ["Explain unfamiliar training terms when they first appear."]
+  },
+  "voice": {
+    "calibration_status": "provisional",
+    "rules": [
+      {
+        "instruction": "Address the member directly and use ordinary contractions.",
+        "evidence": "Fictional owner interview: selected a conversational voice.",
+        "confirmed": true
+      },
+      {
+        "instruction": "Keep paragraphs short and put practical details early.",
+        "evidence": "Fictional sample 1: a short invitation followed by time and place.",
+        "confirmed": false
+      },
+      {
+        "instruction": "Use a light, dry aside only when it fits the subject.",
+        "evidence": "Fictional sample 1: one understated aside, without a punchline.",
+        "confirmed": false
+      }
+    ],
+    "avoid_phrases": ["smash your goals", "no excuses", "fitness journey"],
+    "emoji_preference": "none",
+    "punctuation_preferences": ["No em dashes."]
+  },
+  "editorial": {
+    "newsletter_target_words": 200,
+    "blog_target_words": 550,
+    "sales_emphasis": "Use a sales invitation only when it serves the brief.",
+    "cta_preference": "One relevant next step when useful."
+  }
+}

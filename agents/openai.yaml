@@ -1,0 +1,14 @@
+interface:
+  display_name: Membermind Writing
+  short_description: Gym blogs and newsletters in each gym’s own voice
+  default_prompt: Use $membermind-writing to draft a gym newsletter from my topic
+    and facts, using the gym’s saved voice and language preferences.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
